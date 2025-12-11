@@ -29,3 +29,14 @@ Python, Pandas, NumPy, Seaborn, Matplotlib, Scikit-learn, SciPy
 ## Purpose
 
 To explore health risk factors, model kidney function outcomes, and support early detection of CKD using data-driven approaches.
+
+## Citations
+https://scikit-learn.org/stable/index.html
+
+https://www.geeksforgeeks.org/python/python-pearsons-chi-square-test/
+
+https://datagy.io/t-test-python/
+
+https://www.geeksforgeeks.org/machine-learning/feature-importance-with-random-forests/
+
+ChatGPT
